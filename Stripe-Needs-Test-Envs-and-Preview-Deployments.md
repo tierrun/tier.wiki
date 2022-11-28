@@ -1,7 +1,7 @@
 
 Stripe, like most billing engines, has two modes, Live Mode 🚥 and Test Mode 💣. Both of these represent isolated environments, and Test Mode will provide simulated responses for some requests. It's a really useful sandbox to build against as you implement your Stripe integrations. It also comes with a few issues that can come back cause problems later on. 
 
-Working with live data or a long-lived test environment comes with a lot of risk and is not a best practice. Ephemeral test environments with reliable seed data and preview environments are a much safer approach. As we encountered these issues while building Tier, we decided to create [`tier switch`](https://github.com/tierrun/tier#readme) to make it easy to spin up test and preview environments. We thought it was important to share an outline of these issues so that you can be aware of them no matter which approach you take to [implementing pricing](https://www.priceops.org). 
+Working with live data or a long-lived test environment comes with a lot of risk and is not a best practice. Ephemeral test environments with reliable seed data and preview environments are a much safer approach. 
 
 The **6 timebombs** to keep in mind when using Stripe's Test mode:
 1. [Key and ID Collisions](#Key-and-ID-Collisions)
