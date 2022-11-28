@@ -1,5 +1,5 @@
 
-Stripe has two modes, Live Mode 🚥 and Test Mode 💣. Both of these represent isolated environments, and Test Mode will provide simulated responses for some requests. It's a really useful sandbox to build against as you implement your Stripe integrations. It also comes with a few issues that can come back cause problems later on. 
+Stripe, like most billing engines, has two modes, Live Mode 🚥 and Test Mode 💣. Both of these represent isolated environments, and Test Mode will provide simulated responses for some requests. It's a really useful sandbox to build against as you implement your Stripe integrations. It also comes with a few issues that can come back cause problems later on. 
 
 Working with live data or a long-lived test environment comes with a lot of risk and is not a best practice. Ephemeral test environments with reliable seed data and preview environments are a much safer approach. As we encountered these issues while building Tier, we decided to create [`tier switch`](https://github.com/tierrun/tier#readme) to make it easy to spin up test and preview environments. We thought it was important to share an outline of these issues so that you can be aware of them no matter which approach you take to [implementing pricing](https://www.priceops.org). 
 
@@ -10,10 +10,6 @@ The **6 timebombs** to keep in mind when using Stripe's Test mode:
 4. [Product and Price Debris](#Product-and-Price-Debris)
 5. [Maintaining Historical Test Data](#Maintaining-Historical-Test-Data)
 6. [Continuous Integration](#Continuous-Integration)
-
-
-
-
 
 ## Key and ID Collisions
 It's important to note that deleting products and prices can not happen if they have been burned into the audit log. In this situation, you can only archive them, but their IDs and lookup keys remain. This will often cause collisions across simulations and tests.
@@ -71,7 +67,7 @@ It isn’t hard to imagine getting into a situation where changing a price or a 
 
 If engineering was already sheepish about making changes to the pricing model, this just further adds ammo to their argument against it, because no one wants to breathe on that code, for fear of breaking it.
 
-# Make the `switch`
+# Trying `switch`
 By using the `switch` command, you can these issues. This gives you the best of both worlds: The power of Tier and the reliability and reach of Stripe.
 
 With Tier, you get powerful features such as `switch` along with our SDKs, metering, and feature flagging style entitlement checking. 
