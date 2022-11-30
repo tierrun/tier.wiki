@@ -48,11 +48,11 @@ The organization of the dashboard should emulate the most common workflows used 
 For example, the Payments tab includes everything needed to manage the flow of money in and out of your account.
 You can use the Dashboard to perform specific actions, such as refunding a payment or canceling a subscription.
 
-## Destination Charge  Please check…..tricky one
+## Destination Charge 
 This is one of the available Stripe charge types.
 It is recommended when you want your platform to be directly responsible for Stripe fees, refunds, and chargebacks. 
 
-## Direct Charge Please check… tricky one
+## Direct Charge
 This is one of the available Stripe charge types.
 If you want the connected account to be responsible for Stripe fees, refunds, and chargebacks, use direct charges. With this approach, customers won’t be aware of your platform’s existence.
 
