@@ -160,7 +160,7 @@ The Stripe pricing page displays the prices you created, allowing customers to c
 
 ## PriceOps
 
-PriceOps is a methodology for implementing a pricing model that enables flexibility and iteration. It is composed of five pillars: pricing model definition, customer schedule, metering, entitlement checking, and PriceOps tooling. By following the 5 Pillars, organizations can avoid the common pitfalls of mismanaged pricing models, and instead enable responsive and agile iteration. [Read more here](https://priceops.org)
+PriceOps is a methodology for implementing a pricing model that enables flexibility and iteration. It is composed of five pillars: pricing model definition, customer schedule, metering, entitlement checking, and PriceOps tooling. By following the 5 Pillars, organizations can avoid the common pitfalls of mismanaged pricing models, and instead enable responsive and agile iteration. [`Read more here`](https://priceops.org)
 
 ## Product Catalog
 This allows the use of a custom price that hasn’t been preconfigured in Stripe.
