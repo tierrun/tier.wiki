@@ -293,7 +293,7 @@ In contrast, Graduated Billing, bills for the usage within each tier.
 ## Upsell
 A Stripe Capability to Upsell customers to longer billing intervals. 
 This can lead to collecting more revenue.
-See [`Pricing (Usage-Based)`](#Pricing-Usage-Based).
+See [`Pricing (Usage-Based)`](#usage-based-pricing).
 
 ## Webhook
 Webhook is a feature in Stripe that generates Webhook notifications.
