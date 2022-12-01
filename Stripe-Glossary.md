@@ -309,3 +309,6 @@ This is a ‘listener’ within the customer application that receives webhook n
 ## Webhook Events
 These are events that can be generated within any of the Stripe processing cycles and should be picked up by back-end listeners within customer applications.
 They are commonly used to drive status changes in Subscriptions, Billing, and Payments.
+
+---
+(c) 2022 Tier.run Inc.
