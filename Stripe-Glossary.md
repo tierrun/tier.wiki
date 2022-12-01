@@ -161,7 +161,7 @@ The Stripe pricing page displays the prices you created, allowing customers to c
 ## Product Catalog
 This allows the use of a custom price that hasn’t been preconfigured in Stripe.
 For example, platforms that manage their product catalog outside of Stripe will make use of their own Custom catalog. 
-See also ‘Pricing Inline’.
+See also [`Inline Pricing`](#inline-pricing).
 
 ## Provision
 This refers to the provision (commencement) of the service, which starts on receipt of a payment.
@@ -242,7 +242,7 @@ They are triggered every time a subscription is created or changed. Some events 
 Webhook endpoints can be developed for listening for events. 
 
 ## Subscription Lifecycle.
-See ‘Subscription’  
+See [`Subscription`](#Subscription)
 
 ## Subscription Phases
 Subscription phases are a way of building phased changes into a subscription and specifying what properties of the subscription will change in each phase.
@@ -259,7 +259,7 @@ In both cases, no tax is calculated on the invoice.
 
 ## Tax Rates
 Stripe allows you to define any number of tax rates and apply them to invoices, subscriptions, and one-time payments when using Checkout. 
-See ‘Inclusive/Exclusive’.
+See [`Inclusive`](#Inclusive-Tax-behavior) / [`Exclusive`](#Exclusive-Tax-behavior).
 
 ## Tiered Pricing
 Tiered pricing is a non-linear pricing structure.
@@ -293,7 +293,7 @@ In contrast, Graduated Billing, bills for the usage within each tier.
 ## Upsell
 A Stripe Capability to Upsell customers to longer billing intervals. 
 This can lead to collecting more revenue.
-See ‘Pricing (Usage-Based)’.
+See [`Pricing (Usage-Based)`](#Pricing-Usage-Based).
 
 ## Webhook
 Webhook is a feature in Stripe that generates Webhook notifications.
