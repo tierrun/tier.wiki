@@ -10,8 +10,7 @@ It can take the form of showing the cardholder an authentication page on their b
 3D Secure is known as "_Verified by Visa_", "_SecureCode_" by Mastercard, and "_American Express SafeKey_" by American Express.
 
 
-## Aggregated Metered Usage
-In this mode, the metered use of the provided service is aggregated for Customer Billing.
+## Aggregate Metered Usage
 
 Aggregated Metered Usage refers to the summed amount of usage of a particular resource or service, typically measured over a specific period of time, and often presented in aggregate form for the purpose of billing or analysis. This can refer to any type of resource or service that can be measured and tracked, such as data, storage, internet usage, or even things like electrical consumption. 
 
@@ -22,6 +21,7 @@ The meters are connected to a central system that collects the data in real-time
 One of the key benefits of aggregated metered usage is that it allows for more accurate billing and pricing of the resource, as it provides a more detailed and precise picture of how the resource is being used. It can also help to identify and address any potential issues with the distribution or supply of the resource, and can be used to support sustainability efforts by providing information on resource consumption patterns.
 
 See [Roll Ups](#roll-ups).
+See [Aggregation Mode](#aggreagation-mode).
 
 ## Aggregation Mode
 
