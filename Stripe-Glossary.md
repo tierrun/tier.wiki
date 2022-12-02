@@ -111,7 +111,27 @@ Stripe will handle onboarding, account management, and identity verification for
 This Stripe model allows users to access your service without being asked for payment information.
 
 ## Good-better-best
-This is a Stripe Service Tier. If it is selected a flat-rate pricing model (called good-better-best) will be applied to the Customer rather than an escalating pricing model. 
+Good-better-best is Stripe's nomeclature for describing a typical SaaS pricing model with 3 (or some number) plans. Stripe's examples of Good-better-best are for Flat Rate pricing models. 
+
+|           | Good      | Better    | Best       |
+|-----------|-----------|-----------|------------|
+| Price     | $10/month | $20/month | $150/month |
+
+Because Stripe does not handle the tracking of features which are not billable, you will not keep track of feature packaging directly in Stripe. 
+
+For example, if you wanted a Good-better-best plan like this: 
+|           | Good      | Better    | Best       |
+|-----------|-----------|-----------|------------|
+| Price     | $10/month | $20/month | $150/month |
+| Feature A |     ✅     |     ✅     |      ✅     |
+| Feature B |           |     ✅     |      ✅     |
+| Feature C |           |           |      ✅     |
+
+You would need to keep track of Feature A, Feature B, and Feature C within your own code.
+
+If you want to achieve this without writing one-offs and custom logic, a tool like [`Tier`](https://www.tier.run) should be used to model Pricing. 
+
+
 
 ## Graduated Pricing
 Graduated pricing charges for the quantity of service or product used in each pricing tier instead of applying a single price to all usage.
