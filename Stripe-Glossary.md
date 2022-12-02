@@ -5,10 +5,23 @@
 This is an additional layer of authentication that is used by Stripe at checkout, to ensure a purchase is from a legitimate cardholder.
 It can take the form of showing the cardholder an authentication page on their bank’s website, where they’re prompted to enter a verification code sent to their phone or email. 
 
+3D Secure is used by Visa and Mastercard and other issuers to add an extra layer of security to online credit and debit card transactions. It works by requiring the cardholder to enter a one-time code (usually sent via SMS to their phone) during the checkout process, in addition to their regular card details. This helps to prevent fraud and protect both the cardholder and the merchant. Stripe, a company that provides payment processing services, supports 3D Secure as a way to improve the security of transactions made through its platform.
+
+3D Secure is known as "_Verified by Visa_", "_SecureCode_" by Mastercard, and "_American Express SafeKey_" by American Express.
+
 
 ## Aggregated Metered Usage
 In this mode, the metered use of the provided service is aggregated for Customer Billing.
 
+Aggregated Metered Usage refers to the summed amount of usage of a particular resource or service, typically measured over a specific period of time, and often presented in aggregate form for the purpose of billing or analysis. This can refer to any type of resource or service that can be measured and tracked, such as data, storage, internet usage, or even things like electrical consumption. 
+
+This data is typically collected using specialized meters that are added at the point of consumption. 
+
+The meters are connected to a central system that collects the data in real-time. This data is then processed and analyzed to determine the overall consumption of the resource, as well as any patterns or trends that may be present. The collected data can also be used to identify areas where consumption is particularly high, and to develop strategies for reducing consumption and improving efficiency.
+
+One of the key benefits of aggregated metered usage is that it allows for more accurate billing and pricing of the resource, as it provides a more detailed and precise picture of how the resource is being used. It can also help to identify and address any potential issues with the distribution or supply of the resource, and can be used to support sustainability efforts by providing information on resource consumption patterns.
+
+See [Roll Ups](#roll-ups).
 
 ## Aggregation Mode
 
@@ -187,6 +200,10 @@ It provides:
 Within Stripe the exemption status for a customer can be set to either Exempt or Reverse.
 In both cases, no tax is calculated on the invoice.
 In the case where the customer is liable for the tax, set the exemption status to reverse. The invoice and receipt will then include the text “Reverse charge”.
+
+## Roll Ups
+A roll up refers to the process of summarizing data from multiple records or rows into a single record. This can be used to consolidate data and reduce the size of a dataset, or to make it easier to perform certain types of analysis. For example, a company might use roll up to summarize usage data from multiple stores into a single record for each region, or to calculate the total usage for a particular product across all stores. 
+
 
 ## SetupIntents
 A SetupIntent is an important part of onboarding a new Customer. 
