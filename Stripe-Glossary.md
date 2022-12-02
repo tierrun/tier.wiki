@@ -27,7 +27,9 @@ See [Aggregation Mode](#aggreagation-mode).
 
 Customer usage information needs to be recorded for certain Stripe Subscriptions, for example, those that use metered billing.
 Stripe expects that you enhance your own system for recording customer usage, and that this information should be conveyed to Stripe.
-Stripe aggregates this information, a process known as Aggregation Mode. 
+Stripe aggregates this information, a process known as Aggregation Mode. Allowed values are `sum` for summing up all usage during a period, `last_ever` for using the last usage record ever or `max` which uses the usage record with the maximum reported usage during a period. 
+
+See [Mapping to Stripe](https://www.tier.run/docs/mapping/).
 
 
 ## Australian Business Numbers
