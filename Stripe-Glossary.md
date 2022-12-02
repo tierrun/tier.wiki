@@ -21,7 +21,9 @@ The meters are connected to a central system that collects the data in real-time
 One of the key benefits of aggregated metered usage is that it allows for more accurate billing and pricing of the resource, as it provides a more detailed and precise picture of how the resource is being used. It can also help to identify and address any potential issues with the distribution or supply of the resource, and can be used to support sustainability efforts by providing information on resource consumption patterns.
 
 See [Roll Ups](#roll-ups).
+
 See [Aggregation Mode](#aggreagation-mode).
+
 
 ## Aggregation Mode
 
@@ -36,11 +38,29 @@ See [Mapping to Stripe](https://www.tier.run/docs/mapping/).
 Stripe automatically validates all Australian Business Numbers (ABNs) with the Australian Business Register (ABR).
 
 ## Billing Cycle Anchor
-This is used to determine the date of the first full invoice, and, for plans with month or year intervals, the day of the month for subsequent invoices. 
-
+This is used to determine the date of the first full invoice, and, for plans with month or year intervals, the day of the month on which invoices will be issued.  
 
 ## Billing Threshold
-Setting a Billing threshold is a precautionary measure that will limit the amount owed or the products consumed during a billing cycle.
+Billing Thresholds are used to define when an invoice should be generated and sent. This is used in metered billing.
+
+A billing threshold can be set as:
+- an integer value 
+- a monetary value
+
+In either case, when the threshold is reached an invoice will be generate and sent. The meter will also be reset.
+
+As an example: If `billing_thresholds` is set at 10 and you report usage of 15, then:
+1. An invoice for 10 units of consumption will be issued.
+2. A new billing period will or will not be set depending on how you set `reset_billing_cycle_anchor` (see below).
+3. The next period will now be active and it will start counting with `0` units. 
+4. You must add `5` (`15-10=5`) units to your own counter to keep track of the 5 units of consumption that were "lost" when you reports `15` units, which was `5` more than the `billing_thresholds` of 10 you had set.
+   
+
+The attribute `reset_billing_cycle_anchor` will decide what happens next. 
+- If `reset_billing_cycle_anchor` = FALSE then the billing period will not be reset
+- If `reset_billing_cycle_anchor` = TRUE then a new billing period will be set. The billing period will be set to the time that the `billings_thresholds` was triggered.
+
+Setting a Billing threshold is a good precautionary measure that will limit the amount owed by the customer or limit the amount of consumption before bill settlement. 
 
 ## Client Platform
 The front-end application, owned by the Client, that makes use of Stripe, via API calls, for all Billing and Payment processing for Subscriptions on the Client Platform.
