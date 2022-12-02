@@ -41,13 +41,15 @@ Stripe automatically validates all Australian Business Numbers (ABNs) with the A
 This is used to determine the date of the first full invoice, and, for plans with month or year intervals, the day of the month on which invoices will be issued.  
 
 ## Billing Threshold
-Billing Thresholds are used to define when an invoice should be generated and sent. This is used in metered billing.
+Billing Thresholds are used to define when an invoice should be generated and sent. This is used in metered billing. Think of these as interim invoices which are charged based on the amount of usage, but before the billing period ends. It's a way to make many smaller charges rather than one large one at the end of the period.
 
 A billing threshold can be set as:
-- an integer value 
+- an integer value(s) 
 - a monetary value
 
-In either case, when the threshold is reached an invoice will be generate and sent. The meter will also be reset.
+In either case, when the threshold is reached an invoice will be generated and sent. The meter count will also be reset.
+
+⚠️ You do need to maintain some logic on your side to handle certain scenarios and you must be aware of the impact of your setting of `billing_thresholds` on how invoices are calculated. ⚠️
 
 As an example: If `billing_thresholds` is set at 10 and you report usage of 15, then:
 1. An invoice for 10 units of consumption will be issued.
@@ -60,7 +62,7 @@ The attribute `reset_billing_cycle_anchor` will decide what happens next.
 - If `reset_billing_cycle_anchor` = FALSE then the billing period will not be reset
 - If `reset_billing_cycle_anchor` = TRUE then a new billing period will be set. The billing period will be set to the time that the `billings_thresholds` was triggered.
 
-Setting a Billing threshold is a good precautionary measure that will limit the amount owed by the customer or limit the amount of consumption before bill settlement. 
+Setting a Billing threshold is a good precautionary measure that will limit the amount owed by the customer or limit the amount of consumption before the billing period ends. When the billing period ends, the remaining amount of counted usage is charged. 
 
 ## Client Platform
 The front-end application, owned by the Client, that makes use of Stripe, via API calls, for all Billing and Payment processing for Subscriptions on the Client Platform.
