@@ -1,5 +1,26 @@
 ![](https://cdn.hashnode.com/res/hashnode/image/upload/v1670352907078/S2Clt2R1w.png?auto=compress,format&format=webp)
 
+|  |  |  |  |
+|---|---|---|---|
+| [3D Secure](#3d-secure) | [Good-better-best](#good-better-best) | [PriceOps](#priceops) | [Subscription Events](#subscription-events) |
+| [Aggregate Metered Usage](#aggregate-metered-usage) | [Graduated Pricing](#graduated-pricing) | [Product Catalog](#product-catalog) | [Subscription Lifecycle.](#subscription-lifecycle) |
+| [Aggregation Mode](#aggregation-mode) | [Inclusive (Tax Behavior)](#inclusive--tax-behavior-) | [Provision](#provision) | [Subscription Phases](#subscription-phases) |
+| [Australian Business Numbers](#australian-business-numbers) | [Inline Pricing](#inline-pricing) | [Quotes](#quotes) | [Subscription Schedules](#subscription-schedules) |
+| [Billing Cycle Anchor](#billing-cycle-anchor) | [Landing Page](#landing-page) | [Revenue Recognition](#revenue-recognition) | [Tax Exempt](#tax-exempt) |
+| [Billing Threshold](#billing-threshold) | [Licensed Usage](#licensed-usage) | [Reverse Charge](#reverse-charge) | [Tax Rates](#tax-rates) |
+| [Client Platform](#client-platform) | [Metered Billing](#metered-billing) | [Roll Ups](#roll-ups) | [Tiered Pricing](#tiered-pricing) |
+| [Create a Session](#create-a-session) | [Metered Usage](#metered-usage) | [SetupIntents](#setupintents) | [Trials](#trials) |
+| [Custom Accounts](#custom-accounts) | [Multi-currency Prices](#multi-currency-prices) | [Sigma (queries)](#sigma--queries-) | [Usage-based Pricing](#usage-based-pricing) |
+| [Customer Portal (session)](#customer-portal--session-) | [Package Pricing](#package-pricing) | [Smart Retries](#smart-retries) | [Variable Pricing](#variable-pricing) |
+| [Dashboard](#dashboard) | [Pay-what-you-want Pricing](#pay-what-you-want-pricing) | [Standard Account](#standard-account) | [Volume Based Billing](#volume-based-billing) |
+| [Destination Charge](#destination-charge) | [Pause (Payment Collection)](#pause--payment-collection-) | [Standard Pricing](#standard-pricing) | [Upsell](#upsell) |
+| [Direct Charge](#direct-charge) | [PaymentIntent](#paymentintent) | [Stripe](#stripe) | [Webhook](#webhook) |
+| [Dunning Email](#dunning-email) | [Payment Form](#payment-form) | [Stripe CLI](#stripe-cli) | [Webhook Endpoint](#webhook-endpoint) |
+| [European VAT Numbers](#european-vat-numbers) | [Payment Status](#payment-status) | [Stripe-hosted UI](#stripe-hosted-ui) | [Webhook Events](#webhook-events) |
+| [Exclusive (Tax behavior)](#exclusive--tax-behavior-) | [Payment Window.](#payment-window) | [Stripe Ruby Library](#stripe-ruby-library) |  |
+| [Express Account](#express-account) | [Per-seat](#per-seat) | [Stripe Tax](#stripe-tax) |  |
+| [Freemium](#freemium) | [Pricing Page](#pricing-page) | [Subscription](#subscription) |  |
+
 ## 3D Secure
 
 This is an additional layer of authentication that is used by Stripe at checkout, to ensure a purchase is from a legitimate cardholder.
