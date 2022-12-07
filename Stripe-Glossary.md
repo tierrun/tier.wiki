@@ -1,5 +1,9 @@
 ![](https://cdn.hashnode.com/res/hashnode/image/upload/v1670352907078/S2Clt2R1w.png?auto=compress,format&format=webp)
 
+<p align="center"
+<a href="https://www.producthunt.com/posts/stripe-glossary?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-stripe&#0045;glossary" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=370082&theme=light" alt="Stripe&#0032;Glossary - You&#0032;goto&#0032;reference&#0032;for&#0032;Stripe&#0032;related&#0032;terminology&#0046; | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a>
+</p>
+
 |  |  |  |  |
 |---|---|---|---|
 | [3D Secure](#3d-secure) | [Good-better-best](#good-better-best) | [PriceOps](#priceops) | [Subscription Events](#subscription-events) |
