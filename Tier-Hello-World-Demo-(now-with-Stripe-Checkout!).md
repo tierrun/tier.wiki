@@ -306,8 +306,9 @@ tier push pricing-2.json
 Or, if you make edits to the pricing model in the builder, you
 can run `tier push` with the URL again.
 
-For demo purposes, we've cloned it to another `pricing.json`
-document, so you can get the v2 of the demo model here:
+For demo purposes, we've cloned it to [another `pricing.json`
+document](https://model.tier.run/cld3cjaji0ijpftf4v116atth),
+so you can get the v2 of the demo model here:
 
 ```
 tier push https://model.tier.run/cld3cjaji0ijpftf4v116atth
