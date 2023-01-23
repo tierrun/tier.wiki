@@ -46,7 +46,7 @@ GitHub](https://github.com/tierrun/tier/releases).
 You can also install it using `go` version 1.19 or later:
 
 ```
-go install tier.run/cmd/tier
+go install tier.run/cmd/tier@latest
 ```
 
 Once it's installed, use the [`tier
