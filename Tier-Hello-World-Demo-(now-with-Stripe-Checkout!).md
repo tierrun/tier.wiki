@@ -21,11 +21,9 @@ To see the app as it exists _before_ adding any Tier integration,
 check out the [`pre-tier`
 branch](https://github.com/tierrun/tier-node-demo/tree/pre-tier).
 
-## Nothing Up Our Sleeves
-
-Nothing described here connects to any services running on
-https://tier.run at run time, or anything at all other than
-Stripe.
+---
+> 🙈 All Stripe API calls go directly to Stripe, not through Tier.
+---
 
 You can think of Tier as a very fancy Stripe client that manages
 metadata and connections.  It sets up your system so that the
