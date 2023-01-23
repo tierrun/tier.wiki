@@ -93,7 +93,7 @@ to track the file in source control or do other things with it,
 you can take a look at [the `pricing.json` file we're
 using](https://model.tier.run/dl/cld3ccfs80ifyftf4i74vnu3z).
 Documentation for the format is available in
-[the Tier docs](https://www.tier.run/docs/pricing.json)
+[the Tier docs](https://www.tier.run/docs/pricing.json).
 
 [3f6e7cf](https://github.com/tierrun/tier-node-demo/commit/3f6e7cf)
 
