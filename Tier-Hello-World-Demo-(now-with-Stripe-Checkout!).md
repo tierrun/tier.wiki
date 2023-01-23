@@ -90,63 +90,10 @@ tier push https://model.tier.run/cld3ccfs80ifyftf4i74vnu3z
 
 Alternatively, if you _enjoy_ writing JSON by hand, or just want
 to track the file in source control or do other things with it,
-we can also create a pricing model by writing a [`pricing.json`
-file](https://www.tier.run/docs/pricing.json)
-
-To do this, we define two plans in our pricing.json file with the
-appropriate tiers.  We're calling the feature `feature:convert`.
-
-```json
-{
-  "plans": {
-    "plan:free@1": {
-      "title": "Convert (free)",
-      "features": {
-        "feature:convert": {
-          "title": "Temperature Conversions",
-          "tiers": [
-            {
-              "upto": 10,
-              "price": 0
-            }
-          ]
-        }
-      }
-    },
-    "plan:pro@1": {
-      "title": "Convert (Pro)",
-      "features": {
-        "feature:convert": {
-          "title": "Temperature Conversions",
-          "tiers": [
-            {
-              "base": 1000,
-              "price": 0,
-              "upto": 100
-            },
-            {
-              "price": 1
-            }
-          ]
-        }
-      }
-    }
-  }
-}
-```
-
-The most important part is that plans are named like
-`plan:<name>@<version>`, and features start with `feature:`.  But
-if you try to do something against the rules, Tier will give you
-an error telling you what's wrong.
-
-When we want to change this scheme, we can do it by adding a new
-plan (or a new version of the `free` or `pro` plan).  Any
-customers still on the old version will be unaffected.
-
-Note that editing the plans in the builder will always bump the
-plan version number on changes, so it's safe to keep pushing the
-same URL over and over again.
+you can take a look at [the `pricing.json` file we're
+using](https://model.tier.run/dl/cld3ccfs80ifyftf4i74vnu3z).
+Documentation for the format is available in
+[the Tier docs](https://www.tier.run/docs/pricing.json)
 
 [3f6e7cf](https://github.com/tierrun/tier-node-demo/commit/3f6e7cf)
 
