@@ -8,7 +8,7 @@ flexible enough to easily be put into practice in much more
 complicated applications.
 
 All of the code for this demo is available on GitHub, at
-[tierrun/tier-node-demo](https://github.com/tierrun/tier-node-demo).
+[tierrun/tier-node-demo](https://github.com/tierrun/tier-node-demo/tree/isaacs/checkout).
 
 ## The App
 
