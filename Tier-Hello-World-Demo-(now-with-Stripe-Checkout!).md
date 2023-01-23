@@ -41,7 +41,7 @@ brew install tierrun/tap/tier
 ```
 
 Binaries for major architectures can be found [on
-GitHub](https://github.com/tierrun/tier/releases).
+GitHub](https://tier.run/releases).
 
 You can also install it using `go` version 1.19 or later:
 
