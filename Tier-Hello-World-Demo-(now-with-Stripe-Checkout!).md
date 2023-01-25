@@ -168,7 +168,7 @@ to collect your customer's information using Stripe Checkout.
 
 To do that with Tier, we provide the `success_url` and
 `cancel_url` to `tier.subscribe()`, and redirect the user to the
-resulting `checkout_url`.
+resulting `url` field.
 
 In the demo app, we can use the
 [`actual-request-url`](http://npm.im/actual-request-url) module
@@ -176,21 +176,21 @@ to figure the url we're coming from, and redirect them
 appropriately.
 
 ```js
-const url = actualRequestUrl(req)
-const successUrl = String(new URL('/checkout_success?plan='+plan, url))
-const cancelUrl = String(new URL('/checkout_cancel', url))
+const reqUrl = actualRequestUrl(req)
+const successUrl = String(new URL('/checkout_success?plan='+plan, reqUrl))
+const cancelUrl = String(new URL('/checkout_cancel', reqUrl))
 
-const { checkout_url } = await tier.checkout(`org:${user}`, successUrl, {
+const { url } = await tier.checkout(`org:${user}`, successUrl, {
   cancelUrl,
   features: plan,
 })
-res.redirect(checkout_url)
+res.redirect(url)
 ```
 
 Once they complete the Stripe Checkout process, they'll be
 subscribed to the specified plan.
 
-[d2f687f](https://github.com/tierrun/tier-node-demo/commit/d2f687f)
+[75eb851](https://github.com/tierrun/tier-node-demo/commit/75eb851)
 
 ## Reporting Usage
 
@@ -291,14 +291,14 @@ information without changing any subscriptions as a result.
 ```js
 routes.get('/payment', log, mustLogin, async (req, res) => {
   const user = req.cookies.user
-  const url = actualRequestUrl(req)
-  const success = String(new URL('/', url))
-  const { checkout_url } = await tier.checkout(`org:${user}`, success)
-  res.redirect(checkout_url)
+  const reqUrl = actualRequestUrl(req)
+  const success = String(new URL('/', reqUrl))
+  const { url } = await tier.checkout(`org:${user}`, success)
+  res.redirect(url)
 })
 ```
 
-[d2f687f](https://github.com/tierrun/tier-node-demo/commit/d2f687f)
+[75eb851](https://github.com/tierrun/tier-node-demo/commit/75eb851)
 
 ## That's it!
 
